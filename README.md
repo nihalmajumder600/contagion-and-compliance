@@ -1,8 +1,5 @@
-# Research Code 
-
-This repository contains the source code used in the paper:
-
-**Co-Evolving Contagion and Compliance: Behavioral Complexities of Voluntary Non-pharmaceutical Interventions**
+# Source Code for
+## Co-Evolving Contagion and Compliance: Behavioral Complexities of Voluntary Non-pharmaceutical Interventions
 
 MATLAB codes for equilibrium infection prevalence, NPI adherence dynamics, and heatmap visualizations in a coupled behavioral–epidemiological model.
 ## MATLAB Codes
