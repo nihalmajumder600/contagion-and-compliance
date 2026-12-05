@@ -1,7 +1,7 @@
 # Source Code for
 ## Co-Evolving Contagion and Compliance: Behavioral Complexities of Voluntary Non-pharmaceutical Interventions
 
-MATLAB codes for equilibrium infection prevalence, NPI adherence dynamics, and heatmap visualizations in a coupled behavioral–epidemiological model.
+MATLAB codes for equilibrium infection prevalence, NPI adherence dynamics, and heatmap visualizations.
 ## MATLAB Codes
 
 1. compliance_cost_transmission_effects.m – Numerical analysis of equilibrium infection prevalence and NPI adherence under different compliance costs and intervention efficacies.
