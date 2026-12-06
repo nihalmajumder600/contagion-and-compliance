@@ -10,6 +10,6 @@ MATLAB codes for equilibrium infection prevalence, NPI adherence dynamics, and h
 
 3. beta_vs_e_heatmap_for_x_eq.m – Generates the heatmap of equilibrium NPI adherence as a function of transmission rate and NPI efficacy.
 
-## Python Codes
+## Python Code
 
 critical_transmission_thresholds.py - Generates the numerical bifurcation plot illustrating the critical transmission thresholds across the three endemic equilibria
